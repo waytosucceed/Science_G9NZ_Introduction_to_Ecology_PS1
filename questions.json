@@ -1,0 +1,74 @@
+{
+  "heading": "G9NZ_Introduction to Ecology",
+  "topics": [
+    {
+      "heading": "Introduction to Ecology",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Ecology is the study of how organisms interact with each other and with their environment.<br>(a) Define ecology.<br>(b) Explain how living things and non-living factors interact in an ecosystem.<br>(c) Use a New Zealand example, such as a forest or harbour to illustrate your answer."],
+          "text_area": "",
+          "answer": ["(a) Ecology is the scientific study of how living things interact with each other and with their environment.<br>(b) In an ecosystem, living things such as plants, animals, and microorganisms interact with one another and depend on non-living factors such as sunlight, water, air, and soil. Plants use sunlight, water, and carbon dioxide to make food. Animals depend on plants and other animals for food and shelter. These interactions help organisms survive and maintain the ecosystem.<br>(c) For example: In a New Zealand forest ecosystem, trees provide food and shelter for birds such as the tui. The tui feeds on nectar from flowers, while the trees depend on sunlight, water, and nutrients from the soil to grow. Therefore, both the living organisms and the non-living factors work together to support life within the ecosystem."]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["Define the term habitat. (3 marks)"],
+          "text_area": "",
+          "answer": ["A habitat is the place where an organism lives, finds food, obtains shelter, and reproduces. Different organisms occupy different habitats depending on the resources they need to survive."]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["using the images provided below, identify the habitat of each organism shown. Give your answers in the space provided.<br><img width='30%' src='./assests/images/4.png'><br>1. Paddle crab: ______<br>2. Fern: ______<br>3. Tui: ______<br>4. Tuatua: ______<br>5. E. Coli: ______<br>6. Frog: ______<br><i>Hint: Forest, Forest floor, Wetlands, Mammalian gut, Sandy shores</i>"],
+          "input": ["","","","","",""],
+          "answer": ["Sandy shores","Forest floor","Forest","Sandy shores","Mammalian gut","Wetlands"]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+          "question": ["Name three living components and three non-living components of a harbour ecosystem.<br><img width='45%' src='./assests/images/5.png'><br> (3 marks)"],
+          "text_area": "",
+          "answer": ["<b>Living components:</b> Fish, Paddle crab, Tuatua <br><br><b>Non-living components:</b> Rock, Water, Wind"]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["Paddle crabs are well adapted to life on New Zealand's sandy shores.<br><img width='40%' src='./assests/images/6.png'><br>(a) Define the term adaptation.<br>(b) Using the image provided, describe the adaptations of the paddle crab and explain how these adaptations help it survive in a sandy shore ecosystem. (5 marks)"],
+          "text_area": "",
+          "answer": ["Adaptation is a structural, behavioural, or physiological feature that has evolved over time and helps an organism survive and reproduce in its environment.<br>Over time, the paddle crab has evolved several adaptations that help it survive on New Zealand's sandy shores:<br>1. Claws help the paddle crab catch food and defend itself from predators.<br>2.Jointed legs allow it to move quickly across the sand, helping it escape danger and search for food.<br>3. Paddle legs are used for swimming and digging into the sand for protection.<br>4. Gills enable the paddle crab to breathe underwater.<br>5. A hard exoskeleton protects its soft internal organs from injury and predators.<br>6. Colouration helps it blend in with the sand, making it less visible to predators."]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+           "question": ["The kiwi is New Zealand's national bird and is well adapted to life on the forest floor.<br><img width='30%' src='./assests/images/7.png'><br>Describe the adaptations of the kiwi and explain how these adaptations help it survive in a forest ecosystem. (3 marks)"],
+          "text_area": "",
+          "answer": ["The kiwi has several adaptations that have evolved over time and help it survive on the forest floor of New Zealand.<br>1. A long beak allows the kiwi to probe through leaf litter and soil in search of insects and worms.<br>2. Sensitive whisker-like feathers around the base of the beak help it detect objects and navigate in the dark.<br>3. Brown, mottled feathers provide excellent camouflage by blending in with the colours of the forest floor, helping it avoid predators.<br>4. Nocturnal behaviour means the kiwi is most active at night, when many of its prey are also active and easier to find."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["Explain why scientists use scientific names instead of common names. (3 marks)"],
+          "text_area": "",
+          "answer": ["Scientists use scientific names because they are the same all over the world and help avoid confusion caused by different common names. Scientific names make it easier for scientists to accurately identify and communicate about organisms."]
+        },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": ["State the rules that must be followed when writing scientific names."],
+          "text_area": "",
+          "answer": ["When writing scientific names, the following rules must be followed:<br>1. The genus name begins with a capital letter.<br>2. The species name begins with a lowercase letter.<br>3. Both names are written in italics when typed.<br>4. If handwritten, the genus and species names should be underlined separately."]
+        }
+      ]
+    }
+  ]
+}
